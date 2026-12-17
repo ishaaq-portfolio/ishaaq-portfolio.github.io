@@ -1,0 +1,70 @@
+media:
+  input: projects
+  output: projects
+
+content:
+  - name: portfolio
+    label: Portfolio Content
+    type: file
+    path: content.json
+    format: json
+    fields:
+      - name: name
+        label: Full Name
+        type: string
+
+      - name: headline
+        label: Professional Headline
+        type: string
+
+      - name: about
+        label: About Me
+        type: text
+
+      - name: email
+        label: Email
+        type: string
+
+      - name: phone
+        label: Phone
+        type: string
+
+      - name: education
+        label: Education
+        type: object
+        list: true
+        fields:
+          - name: qualification
+            label: Qualification
+            type: string
+          - name: institution
+            label: Institution
+            type: string
+          - name: status
+            label: Status
+            type: string
+
+      - name: skills
+        label: Skills
+        type: string
+        list: true
+
+      - name: languages
+        label: Languages
+        type: string
+        list: true
+
+      - name: projects
+        label: Projects
+        type: object
+        list: true
+        fields:
+          - name: title
+            label: Project Title
+            type: string
+          - name: description
+            label: Description
+            type: text
+          - name: image
+            label: Project Image
+            type: string
