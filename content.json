@@ -1,0 +1,44 @@
+{
+  "name": "Ishaaq Ilham",
+  "headline": "Data Entry Freelancer | Management & IT Graduate | B.A. Undergraduate",
+  "about": "I am a responsible and detail-oriented professional with over 2 years of experience in wholesale business and supply chain management.",
+  "email": "ishaaq.minhaji@gmail.com",
+  "phone": "+94 78 6806261",
+  "education": [
+    {
+      "qualification": "Higher National Diploma (HND) in Management and Information Technology",
+      "institution": "Mercy Education Institute",
+      "status": "Completed"
+    },
+    {
+      "qualification": "Bachelor of Arts (B.A.)",
+      "institution": "South Eastern University of Sri Lanka",
+      "status": "Undergraduate"
+    }
+  ],
+  "skills": [
+    "Advanced Microsoft Excel",
+    "Power Query",
+    "Power BI",
+    "Microsoft Word",
+    "Google Sheets",
+    "Google Docs",
+    "Basic SQL",
+    "Basic Python",
+    "Data Entry",
+    "Data Analysis"
+  ],
+  "languages": [
+    "Tamil - Native",
+    "English - Communication Level",
+    "Arabic - Communication Level",
+    "Sinhala - Communication Level"
+  ],
+  "projects": [
+    {
+      "title": "Sales Performance Dashboard",
+      "description": "An Excel project featuring data cleaning, Pivot Tables, Pivot Charts and an interactive sales dashboard.",
+      "image": "projects/Dashboard.PNG"
+    }
+  ]
+}
