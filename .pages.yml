@@ -1,6 +1,17 @@
 media:
-  input: projects
-  output: projects
+  - name: images
+    label: Images
+    input: uploads
+    output: /uploads
+    categories: [image]
+    extensions: [png, jpg, jpeg, webp]
+
+  - name: documents
+    label: Documents
+    input: uploads
+    output: /uploads
+    categories: [document]
+    extensions: [pdf, png, jpg, jpeg]
 
 content:
   - name: portfolio
@@ -28,6 +39,27 @@ content:
       - name: phone
         label: Phone
         type: string
+
+      - name: profile_photo
+        label: Profile Photo
+        type: image
+        options:
+          media: images
+
+      - name: cv
+        label: Upload CV
+        type: file
+        options:
+          media: documents
+          extensions: [pdf, png, jpg, jpeg]
+
+      - name: certificates
+        label: Certificates
+        type: file
+        list: true
+        options:
+          media: documents
+          extensions: [pdf, png, jpg, jpeg]
 
       - name: education
         label: Education
@@ -68,3 +100,7 @@ content:
           - name: image
             label: Project Image
             type: string
+
+settings:
+  content:
+    merge: true
