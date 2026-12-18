@@ -47,7 +47,8 @@
     {
       "title": "Sales Performance Dashboard",
       "description": "Developed an interactive sales performance dashboard using Microsoft Excel. Performed data cleaning and transformation using Power Query, created Pivot Tables and Pivot Charts, and designed an interactive dashboard with slicers to analyse sales performance and identify business insights.",
-      "image": "projects/Dashboard.PNG"
+      "image": "projects/Dashboard.PNG",
+      "project_link": "https://docs.google.com/spreadsheets/d/19SX53FG4YRYElzJgBjbTZwxYDYD5GBfL/preview"
     }
   ]
 }
