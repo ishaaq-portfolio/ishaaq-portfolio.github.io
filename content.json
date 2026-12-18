@@ -1,48 +1,153 @@
 {
-  "name": "Ishaaq Ilham ",
+  "name": "Ishaaq Ilham",
   "headline": "Junior Data Analyst | Advanced Excel | Power BI | SQL | Python",
-  "about": "I am a motivated Junior Data Analyst with knowledge of Advanced Microsoft Excel, Power Query, Power BI, SQL, Statistics, and Python. I have over 2 years of experience in wholesale business and supply chain management. I am interested in analysing data, identifying trends, and transforming raw data into meaningful insights. I am continuously improving my analytical skills through practical projects and hands-on learning.",
-  "email": "ishaaq.minhaji@gmail.com",
-  "phone": "+94 78 6806261",
+  "hero_status": "Open to data and IT opportunities",
+  "hero_intro": "I turn business records into clean, reliable data. With an HND in Management and Information Technology and over two years in wholesale and supply chain, I bring accuracy and responsibility to data management, spreadsheets and analytics.",
+  "hero_projects_button": "View my projects",
+  "hero_cv_button": "Download CV",
   "profile_photo": "/uploads/CV Picture.jpeg",
-  "certificates": [],
+  "cv": "assets/cv/Ishaaq-Ilham-CV.pdf",
+
+  "about_heading": "About me",
+  "about_subtitle": "Accurate with records, curious about data.",
+  "about": "I am a motivated Junior Data Analyst with knowledge of Advanced Microsoft Excel, Power Query, Power BI, SQL, Statistics, and Python. I have over 2 years of experience in wholesale business and supply chain management.",
+  "about_paragraphs": [
+    "I have completed an HND in Management and Information Technology and am currently reading for a Bachelor of Arts at South Eastern University of Sri Lanka.",
+    "I work with business records and documents and am developing my practical skills in data handling, spreadsheets, databases and analytics. I value accuracy, responsibility and continuous learning."
+  ],
+  "facts": [
+    {
+      "value": "2+ years",
+      "description": "Wholesale and supply chain"
+    },
+    {
+      "value": "HND",
+      "description": "Management and IT, completed"
+    },
+    {
+      "value": "B.A.",
+      "description": "Undergraduate, SEUSL"
+    }
+  ],
+
+  "education_heading": "Education",
+  "education_subtitle": "Management, information technology and arts.",
   "education": [
     {
       "qualification": "Higher National Diploma (HND) in Management and Information Technology",
       "institution": "Mercy Education Institute",
-      "status": "Completed"
+      "description": "Higher National Diploma in Management and Information Technology.",
+      "status": "Completed",
+      "year": "2024–2025"
     },
     {
       "qualification": "Bachelor of Arts (B.A.)",
       "institution": "South Eastern University of Sri Lanka",
-      "status": "Undergraduate"
+      "description": "Undergraduate degree.",
+      "status": "Undergraduate",
+      "year": "2025–Present"
     }
   ],
+
+  "technical_heading": "Technical skills",
+  "technical_subtitle": "The tools I use for data entry, cleaning, analysis and reporting.",
+  "technical_skills": [
+    {
+      "category": "Spreadsheets and Office",
+      "items": [
+        "Microsoft Excel",
+        "Advanced Excel",
+        "Power Query",
+        "Power Pivot",
+        "Pivot Tables & Pivot Charts",
+        "Microsoft Word",
+        "Google Sheets",
+        "Google Docs"
+      ]
+    },
+    {
+      "category": "Analytics and Reporting",
+      "items": [
+        "Power BI",
+        "Data Analysis",
+        "Data Visualization",
+        "Data Modelling",
+        "DAX",
+        "Statistical Analysis"
+      ]
+    },
+    {
+      "category": "Databases and Programming",
+      "items": [
+        "Basic SQL",
+        "Basic Python"
+      ]
+    },
+    {
+      "category": "Data Operations",
+      "items": [
+        "Data Entry",
+        "Data Cleaning",
+        "Data Management"
+      ]
+    }
+  ],
+
   "skills": [
     "Advanced Microsoft Excel",
     "Power Query",
     "Power BI",
+    "Power Pivot",
+    "Pivot Tables & Pivot Charts",
+    "Data Analysis",
+    "Data Cleaning",
+    "Data Visualization",
     "Microsoft Word",
     "Google Sheets",
     "Google Docs",
     "Basic SQL",
     "Basic Python",
-    "Data Entry",
-    "Data Analysis",
-    "Data Cleaning",
-    "Data Visualization",
-    "Power Pivot",
-    "Pivot Tables & Pivot Charts",
-    "Data Modelling",
-    "DAX (Data Analysis Expressions)",
-    "Statistical Analysis"
+    "Data Entry"
   ],
+
+  "professional_heading": "Professional skills",
+  "professional_subtitle": "How I work with data, documents and people.",
+  "professional_skills": [
+    {
+      "title": "Accuracy",
+      "description": "Careful checking of records so figures and documents can be trusted."
+    },
+    {
+      "title": "Responsibility",
+      "description": "Reliable handling of assigned business tasks and responsibilities."
+    },
+    {
+      "title": "Continuous Learning",
+      "description": "Continuously improving knowledge of Excel, Power BI, SQL and Python."
+    },
+    {
+      "title": "Business Understanding",
+      "description": "Over two years of experience in wholesale and supply chain management."
+    },
+    {
+      "title": "Records Management",
+      "description": "Organising business records and documents into usable formats."
+    },
+    {
+      "title": "Data Cleaning",
+      "description": "Preparing data for analysis and reporting."
+    }
+  ],
+
   "languages": [
     "Tamil - Native",
     "English - Communication Level",
     "Arabic - Communication Level",
     "Sinhala - Communication Level"
   ],
+
+  "projects_heading": "My projects",
+  "projects_subtitle": "Selected projects showcasing data analysis and dashboard design.",
   "projects": [
     {
       "title": "Sales Performance Dashboard",
@@ -50,5 +155,40 @@
       "image": "projects/Dashboard.PNG",
       "project_link": "https://docs.google.com/spreadsheets/d/19SX53FG4YRYElzJgBjbTZwxYDYD5GBfL/preview"
     }
-  ]
+  ],
+
+  "certificates_heading": "Certifications & achievements",
+  "certificates_subtitle": "Professional learning and achievements.",
+  "certificates": [],
+
+  "experience_heading": "Practical experience",
+  "experience_subtitle": "Hands-on work with business data and operations.",
+  "experience": [
+    {
+      "title": "Wholesale Business & Supply Chain Management",
+      "company": "Wholesale Business",
+      "description": "Over 2 years of practical experience in wholesale business operations and supply chain management. Experienced in maintaining business records, handling documents, managing daily activities, and supporting stock and order management.",
+      "dates": "Over 2 years"
+    }
+  ],
+
+  "contact_heading": "Contact me",
+  "contact_subtitle": "For professional opportunities and collaboration, please get in touch.",
+  "email": "ishaaq.minhaji@gmail.com",
+  "phone": "+94 78 6806261",
+  "linkedin": "",
+  "github": "",
+
+  "navigation": {
+    "home": "Home",
+    "about": "About",
+    "education": "Education",
+    "skills": "Skills",
+    "projects": "Projects",
+    "certificates": "Certificates",
+    "experience": "Experience",
+    "contact": "Contact me"
+  },
+
+  "footer_text": "All rights reserved."
 }
