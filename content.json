@@ -1,20 +1,18 @@
 {
-  "name": "Ishaaq Ilham",
+  "name": "Ishaaq Ilham ",
   "headline": "Junior Data Analyst | Advanced Excel | Power BI | SQL | Python",
   "hero_status": "Open to data and IT opportunities",
   "hero_intro": "I turn business records into clean, reliable data. With an HND in Management and Information Technology and over two years in wholesale and supply chain, I bring accuracy and responsibility to data management, spreadsheets and analytics.",
   "hero_projects_button": "View my projects",
   "hero_cv_button": "Download CV",
   "profile_photo": "/uploads/CV Picture.jpeg",
-  "cv": "assets/cv/Ishaaq-Ilham-CV.pdf",
-
   "about_heading": "About me",
   "about_subtitle": "Accurate with records, curious about data.",
-  "about": "I am a motivated Junior Data Analyst with knowledge of Advanced Microsoft Excel, Power Query, Power BI, SQL, Statistics, and Python. I have over 2 years of experience in wholesale business and supply chain management.",
   "about_paragraphs": [
     "I have completed an HND in Management and Information Technology and am currently reading for a Bachelor of Arts at South Eastern University of Sri Lanka.",
     "I work with business records and documents and am developing my practical skills in data handling, spreadsheets, databases and analytics. I value accuracy, responsibility and continuous learning."
   ],
+  "about": "I am a motivated Junior Data Analyst with knowledge of Advanced Microsoft Excel, Power Query, Power BI, SQL, Statistics, and Python. I have over 2 years of experience in wholesale business and supply chain management.",
   "facts": [
     {
       "value": "2+ years",
@@ -29,7 +27,6 @@
       "description": "Undergraduate, SEUSL"
     }
   ],
-
   "education_heading": "Education",
   "education_subtitle": "Management, information technology and arts.",
   "education": [
@@ -48,7 +45,6 @@
       "year": "2025–Present"
     }
   ],
-
   "technical_heading": "Technical skills",
   "technical_subtitle": "The tools I use for data entry, cleaning, analysis and reporting.",
   "technical_skills": [
@@ -92,7 +88,6 @@
       ]
     }
   ],
-
   "skills": [
     "Advanced Microsoft Excel",
     "Power Query",
@@ -109,7 +104,6 @@
     "Basic Python",
     "Data Entry"
   ],
-
   "professional_heading": "Professional skills",
   "professional_subtitle": "How I work with data, documents and people.",
   "professional_skills": [
@@ -138,14 +132,12 @@
       "description": "Preparing data for analysis and reporting."
     }
   ],
-
   "languages": [
     "Tamil - Native",
     "English - Communication Level",
     "Arabic - Communication Level",
     "Sinhala - Communication Level"
   ],
-
   "projects_heading": "My projects",
   "projects_subtitle": "Selected projects showcasing data analysis and dashboard design.",
   "projects": [
@@ -156,11 +148,9 @@
       "project_link": "https://docs.google.com/spreadsheets/d/19SX53FG4YRYElzJgBjbTZwxYDYD5GBfL/preview"
     }
   ],
-
   "certificates_heading": "Certifications & achievements",
   "certificates_subtitle": "Professional learning and achievements.",
   "certificates": [],
-
   "experience_heading": "Practical experience",
   "experience_subtitle": "Hands-on work with business data and operations.",
   "experience": [
@@ -171,14 +161,12 @@
       "dates": "Over 2 years"
     }
   ],
-
   "contact_heading": "Contact me",
   "contact_subtitle": "For professional opportunities and collaboration, please get in touch.",
   "email": "ishaaq.minhaji@gmail.com",
   "phone": "+94 78 6806261",
   "linkedin": "",
   "github": "",
-
   "navigation": {
     "home": "Home",
     "about": "About",
@@ -189,6 +177,5 @@
     "experience": "Experience",
     "contact": "Contact me"
   },
-
   "footer_text": "All rights reserved."
 }
