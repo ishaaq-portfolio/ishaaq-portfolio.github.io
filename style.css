@@ -177,3 +177,22 @@ footer a{text-decoration:none}footer a:hover{color:#fff}
   margin: 0 auto 20px;
   box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
 }
+.status-dot {
+  display: inline-block;
+  width: 9px;
+  height: 9px;
+  background: #22c55e;
+  border-radius: 50%;
+  margin-right: 8px;
+  box-shadow: 0 0 6px #22c55e, 0 0 12px #22c55e;
+  animation: greenPulse 1.5s infinite;
+}
+
+@keyframes greenPulse {
+  0%, 100% {
+    box-shadow: 0 0 5px #22c55e, 0 0 10px #22c55e;
+  }
+  50% {
+    box-shadow: 0 0 10px #22c55e, 0 0 20px #22c55e;
+  }
+}
