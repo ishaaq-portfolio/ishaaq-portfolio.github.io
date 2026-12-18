@@ -100,6 +100,9 @@ content:
           - name: image
             label: Project Image
             type: string
+          - name: project_link
+            label: Project Link
+            type: string
 
 settings:
   content:
