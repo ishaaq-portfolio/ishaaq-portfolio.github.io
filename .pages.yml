@@ -11,7 +11,7 @@ media:
     input: uploads
     output: /uploads
     categories: [document]
-    extensions: [pdf, png, jpg, jpeg]
+    extensions: [pdf, png, jpg, jpeg, xlsx, xls, csv, doc, docx, ppt, pptx, txt]
 
 content:
   - name: portfolio
@@ -190,14 +190,26 @@ content:
           - name: title
             label: Project Title
             type: string
+
           - name: description
-            label: Description
+            label: Project Description
             type: text
+
           - name: image
-            label: Project Image Path
-            type: string
+            label: Upload Project Image
+            type: image
+            options:
+              media: images
+
+          - name: project_file
+            label: Upload Project File
+            type: file
+            options:
+              media: documents
+              extensions: [xlsx, xls, csv, pdf, doc, docx, ppt, pptx, txt]
+
           - name: project_link
-            label: Project Link
+            label: Project External Link
             type: string
 
       # Certificates
