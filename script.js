@@ -88,7 +88,10 @@
       // HOME
       setText('.hero h1', data.name);
       setText('.hero .headline', data.headline);
-      setText('.hero .pill', data.hero_status);
+     const heroPill = document.querySelector('.hero .pill');
+if (heroPill) {
+  heroPill.innerHTML = '<span class="status-dot"></span>' + (data.hero_status || '');
+}
       setText('.hero .lead', data.hero_intro);
 
       var photo = document.querySelector('.hero .profile-photo');
