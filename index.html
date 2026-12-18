@@ -267,7 +267,7 @@ fetch('content.json')
         const description = document.createElement('p');
         description.textContent = project.description;
 
-        card.append(heading, description);
+               card.append(heading, description);
 
         if (project.image) {
           const img = document.createElement('img');
@@ -276,6 +276,18 @@ fetch('content.json')
           img.style.maxWidth = '100%';
           img.style.height = 'auto';
           card.appendChild(img);
+        }
+
+        if (project.project_link) {
+          const button = document.createElement('a');
+          button.href = project.project_link;
+          button.textContent = 'View Excel Project';
+          button.className = 'btn small';
+          button.target = '_blank';
+          button.rel = 'noopener noreferrer';
+          button.style.display = 'inline-block';
+          button.style.marginTop = '15px';
+          card.appendChild(button);
         }
 
         projects.appendChild(card);
