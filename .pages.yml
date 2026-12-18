@@ -20,6 +20,8 @@ content:
     path: content.json
     format: json
     fields:
+
+      # Home / Profile
       - name: name
         label: Full Name
         type: string
@@ -28,16 +30,20 @@ content:
         label: Professional Headline
         type: string
 
-      - name: about
-        label: About Me
-        type: text
-
-      - name: email
-        label: Email
+      - name: hero_status
+        label: Availability Status
         type: string
 
-      - name: phone
-        label: Phone
+      - name: hero_intro
+        label: Home Introduction
+        type: text
+
+      - name: hero_projects_button
+        label: Projects Button Text
+        type: string
+
+      - name: hero_cv_button
+        label: CV Button Text
         type: string
 
       - name: profile_photo
@@ -51,15 +57,46 @@ content:
         type: file
         options:
           media: documents
-          extensions: [pdf, png, jpg, jpeg]
+          extensions: [pdf]
 
-      - name: certificates
-        label: Certificates
-        type: file
+      # About Me
+      - name: about_heading
+        label: About Section Heading
+        type: string
+
+      - name: about_subtitle
+        label: About Section Subtitle
+        type: string
+
+      - name: about_paragraphs
+        label: About Paragraphs
+        type: text
         list: true
-        options:
-          media: documents
-          extensions: [pdf, png, jpg, jpeg]
+
+      - name: about
+        label: About Me (Main Description)
+        type: text
+
+      - name: facts
+        label: About Highlights
+        type: object
+        list: true
+        fields:
+          - name: value
+            label: Highlight
+            type: string
+          - name: description
+            label: Description
+            type: string
+
+      # Education
+      - name: education_heading
+        label: Education Heading
+        type: string
+
+      - name: education_subtitle
+        label: Education Subtitle
+        type: string
 
       - name: education
         label: Education
@@ -72,19 +109,78 @@ content:
           - name: institution
             label: Institution
             type: string
+          - name: description
+            label: Description
+            type: text
           - name: status
             label: Status
             type: string
+          - name: year
+            label: Year
+            type: string
+
+      # Technical Skills
+      - name: technical_heading
+        label: Technical Skills Heading
+        type: string
+
+      - name: technical_subtitle
+        label: Technical Skills Subtitle
+        type: string
+
+      - name: technical_skills
+        label: Technical Skill Categories
+        type: object
+        list: true
+        fields:
+          - name: category
+            label: Category Name
+            type: string
+          - name: items
+            label: Skills
+            type: string
+            list: true
 
       - name: skills
-        label: Skills
+        label: Skills (Simple List)
         type: string
         list: true
 
+      # Professional Skills
+      - name: professional_heading
+        label: Professional Skills Heading
+        type: string
+
+      - name: professional_subtitle
+        label: Professional Skills Subtitle
+        type: string
+
+      - name: professional_skills
+        label: Professional Skills
+        type: object
+        list: true
+        fields:
+          - name: title
+            label: Skill Title
+            type: string
+          - name: description
+            label: Description
+            type: text
+
+      # Languages
       - name: languages
         label: Languages
         type: string
         list: true
+
+      # Projects
+      - name: projects_heading
+        label: Projects Heading
+        type: string
+
+      - name: projects_subtitle
+        label: Projects Subtitle
+        type: string
 
       - name: projects
         label: Projects
@@ -98,11 +194,128 @@ content:
             label: Description
             type: text
           - name: image
-            label: Project Image
+            label: Project Image Path
             type: string
           - name: project_link
             label: Project Link
             type: string
+
+      # Certificates
+      - name: certificates_heading
+        label: Certificates Heading
+        type: string
+
+      - name: certificates_subtitle
+        label: Certificates Subtitle
+        type: string
+
+      - name: certificates
+        label: Certificates
+        type: object
+        list: true
+        fields:
+          - name: title
+            label: Certificate Name
+            type: string
+          - name: institution
+            label: Issuing Institution
+            type: string
+          - name: year
+            label: Year
+            type: string
+          - name: file
+            label: Certificate File
+            type: file
+            options:
+              media: documents
+              extensions: [pdf, png, jpg, jpeg]
+
+      # Practical Experience
+      - name: experience_heading
+        label: Experience Heading
+        type: string
+
+      - name: experience_subtitle
+        label: Experience Subtitle
+        type: string
+
+      - name: experience
+        label: Practical Experience
+        type: object
+        list: true
+        fields:
+          - name: title
+            label: Job Title
+            type: string
+          - name: company
+            label: Company / Organisation
+            type: string
+          - name: description
+            label: Description
+            type: text
+          - name: dates
+            label: Dates
+            type: string
+
+      # Contact
+      - name: contact_heading
+        label: Contact Heading
+        type: string
+
+      - name: contact_subtitle
+        label: Contact Subtitle
+        type: string
+
+      - name: email
+        label: Email
+        type: string
+
+      - name: phone
+        label: Phone
+        type: string
+
+      - name: linkedin
+        label: LinkedIn Profile Link
+        type: string
+
+      - name: github
+        label: GitHub Profile Link
+        type: string
+
+      # Navigation
+      - name: navigation
+        label: Navigation Labels
+        type: object
+        fields:
+          - name: home
+            label: Home
+            type: string
+          - name: about
+            label: About
+            type: string
+          - name: education
+            label: Education
+            type: string
+          - name: skills
+            label: Skills
+            type: string
+          - name: projects
+            label: Projects
+            type: string
+          - name: certificates
+            label: Certificates
+            type: string
+          - name: experience
+            label: Experience
+            type: string
+          - name: contact
+            label: Contact
+            type: string
+
+      # Footer
+      - name: footer_text
+        label: Footer Text
+        type: string
 
 settings:
   content:
