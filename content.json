@@ -152,6 +152,12 @@
       "description": "Cleaned and analysed retail sales data using Microsoft Excel. Applied Excel functions, descriptive statistics, and PivotTables to identify sales trends and generate meaningful business insights.",
       "image": "/uploads/Retail Sales Analytics Dashboard.png",
       "project_link": "https://docs.google.com/spreadsheets/d/11IEVGF2PATlioF3eqtNG8caRtW1hriAx/edit?usp=drive_link&ouid=111589417421042271559&rtpof=true&sd=true"
+    },
+    {
+      "title": "Retail Sales Analysis Dashboard | Microsoft Power BI",
+      "description": "An interactive Retail Sales Analysis Dashboard developed using Microsoft Power BI to analyze sales performance across different branches, products, and sales channels. This project includes data cleaning, DAX calculations, KPI tracking, and interactive visualizations to identify sales trends and business performance. Users can explore the data through Year, Month, and Quarter filters.",
+      "image": "/uploads/Sales Analytics Dashboard 2026.png",
+      "project_link": "https://drive.google.com/file/d/1WtR3KJL0Zq6zScpCRTYZUKD3HcLe-50b/view?usp=sharing"
     }
   ],
   "certificates_heading": "Certifications & achievements",
